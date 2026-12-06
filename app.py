@@ -1,7 +1,3 @@
-open -e app.py
-from flask import Flask, render_template, request, jsonify, send_file
-import asyncio, edge_tts, tempfile, os
-from datetime import datetime
 
 app = Flask(__name__)
 state = {"lang": "bn", "pending_action": None}
